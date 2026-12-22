@@ -1,5 +1,13 @@
+<h2 align="center">Ana Clara Gomes de Andrade</h2>
+
 <p align="center">
-  <img src="banner.jpeg" width="100%" alt="Ana Clara GitHub profile banner" />
+  Software Engineering student (4th semester, UniCesumar, Brazil) looking for an internship in software development.<br />
+  <b>Main stack:</b> JavaScript · Java · C · React · React Native · MySQL · Git<br />
+  <a href="https://naclaragsd.github.io/lenadi/">Lenadi (live)</a> · <a href="https://naclaragsd.github.io/Portfolio_website/">Portfolio</a> · <a href="https://www.linkedin.com/in/anaclaragsd">LinkedIn</a> · <a href="mailto:aninhaandrade888@gmail.com">aninhaandrade888@gmail.com</a>
+</p>
+
+<p align="center">
+  <img src="banner.jpeg" width="600" alt="Ana Clara GitHub profile banner" />
 </p>
 
 <p align="center">
@@ -117,17 +125,41 @@ I'm actively looking for my **first internship in Software Development, Data or 
 
 **★ The problem:** students needed a lightweight way to organize subjects, tasks and academic progress, no bloated tool required.
 
-**★ What I learned:** how to take a business rule from paper to a full CRUD flow, and structure task filtering + automatic progress calculation with no backend.
+**★ What I learned:** how to take a business rule from paper to a full CRUD flow, and structure task filtering + automatic progress calculation in plain JavaScript.
 
-**Status:** Version 2 in progress
+**Status:** Version 1 live, Version 2 (backend) in progress
 
 <p>
   <a href="https://github.com/naclaragsd/lenadi">
     <img src="https://img.shields.io/badge/Repository-C4547A?style=flat-square&logo=github&logoColor=white" alt="Lenadi repository" />
   </a>
+  <a href="https://naclaragsd.github.io/lenadi/">
+    <img src="https://img.shields.io/badge/Live%20Demo-8B1A4A?style=flat-square&logo=googlechrome&logoColor=white" alt="Lenadi live demo" />
+  </a>
 </p>
 
 </td>
+
+<td width="50%" valign="top">
+
+### 🗺️ Caça ao Tesouro
+
+`C` `TCP Sockets` `pthreads` `Mutex`
+
+**★ The problem:** two processes playing a treasure hunt over the network, each with its own secret map and no shared memory, so every move has to travel as a message.
+
+**★ What I learned:** to design a message protocol over TCP sockets and keep both players in sync with threads, a mutex and a condition variable. Built in a pair for Operating Systems.
+
+<p>
+  <a href="https://github.com/naclaragsd/caca_tesouro">
+    <img src="https://img.shields.io/badge/Repository-C4547A?style=flat-square&logo=github&logoColor=white" alt="Caça ao Tesouro repository" />
+  </a>
+</p>
+
+</td>
+</tr>
+
+<tr>
 
 <td width="50%" valign="top">
 
@@ -149,40 +181,16 @@ I'm actively looking for my **first internship in Software Development, Data or 
 </p>
 
 </td>
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-### 🏠 House Service
-
-`HTML` `CSS` `JavaScript` `Intersection Observer`
-
-**★ The problem:** simulated a real business brief, a landing page connecting clients with domestic professionals.
-
-**★ What I learned:** how to structure a commercial site and use Intersection Observer to drive scroll-based animation.
-
-<p>
-  <a href="https://github.com/naclaragsd/houseService">
-    <img src="https://img.shields.io/badge/Repository-C4547A?style=flat-square&logo=github&logoColor=white" alt="House Service repository" />
-  </a>
-  <a href="https://naclaragsd.github.io/houseService/">
-    <img src="https://img.shields.io/badge/Live%20Website-8B1A4A?style=flat-square&logo=googlechrome&logoColor=white" alt="House Service live website" />
-  </a>
-</p>
-
-</td>
 
 <td width="50%" valign="top">
 
 ### 🏛️ Portal do Cidadão
 
-`JavaScript` `HTML` `CSS`
+`Java` `MySQL` `JDBC`
 
 **★ The problem:** a civic-tech challenge, letting citizens register and track proposals for their city.
 
-**★ What I learned:** to design dynamic filtering and form validation logic with usability for non-technical users in mind.
+**★ What I learned:** to design dynamic filtering and input validation logic with usability for non-technical users in mind.
 
 <p>
   <a href="https://github.com/naclaragsd/portalDoCidadaoAEP_2026">
